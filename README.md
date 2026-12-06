@@ -67,3 +67,7 @@ Bu proje MIT Lisansı ile lisanslanmıştır. Detaylar için [LICENSE](LICENSE) 
 
 ---
 *Hazırlayan: [Yunus Çetin](https://github.com/arch-yunus)*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
