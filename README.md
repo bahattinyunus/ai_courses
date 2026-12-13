@@ -73,22 +73,32 @@ Bu proje MIT Lisansı ile lisanslanmıştır. Detaylar için [LICENSE](LICENSE) 
 <!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
 
-<a href="https://github.com/ARAT-DYNAMICS">
-  <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ENGINEERING%20%26%20OPEN%20SOURCE-0B1F3A?style=for-the-badge" alt="Arat Dynamics" />
-</a>
+<h3>ai courses — YAPAY ZEKA</h3>
 
-<br/><br/>
+<p>
+  <i>Akıllı sistemler, veri ve geleceğin teknolojileri için geliştirilen öncü çalışma.</i>
+</p>
 
-<img src="https://img.shields.io/badge/PROJECT%20FOCUS-YAPAY%20ZEKA-163A5F?style=for-the-badge" alt="Project focus: YAPAY ZEKA" />
-<img src="https://img.shields.io/badge/OPEN%20SOURCE-ARAT%20DYNAMICS-8B6F47?style=for-the-badge" alt="Open source by Arat Dynamics" />
+<p>
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ENGINEERING-0B1F3A?style=for-the-badge" alt="Arat Dynamics Engineering" />
+  </a>
+  <a href="https://github.com/bahattinyunus/ai_courses#readme">
+    <img src="https://img.shields.io/badge/PROJECT%20FOCUS-YAPAY%20ZEKA-C8102E?style=for-the-badge" alt="PROJECT FOCUS: YAPAY ZEKA" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/OPEN_SOURCE-ARAT_DYNAMICS-1E293B?style=for-the-badge" alt="Open source by Arat Dynamics" />
+  </a>
+</p>
 
-<br/><br/>
+<p>
+  <strong>Building What Comes Next</strong><br/>
+  <sub>Tasarım &amp; Mühendislik: <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> &nbsp;·&nbsp; <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a></sub>
+</p>
 
-<sub><strong>BUILDING WHAT COMES NEXT</strong></sub><br/>
-<sub>Designed &amp; engineered by</sub><br/>
-<a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a>
-&nbsp;&middot;&nbsp;
-<strong>Bahattin Yunus ÇETİN</strong>
+<p>
+  <sub><a href="https://github.com/bahattinyunus/ai_courses#readme">↑ Başa Dön</a></sub>
+</p>
 
 </div>
 <!-- /ARAT-DYNAMICS-BRAND -->
