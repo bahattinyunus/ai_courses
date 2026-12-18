@@ -21,6 +21,9 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+*.cover
+.coverage
+htmlcov/
 
 # Virtual Environments
 venv/
@@ -28,6 +31,7 @@ env/
 ENV/
 env.bak/
 venv.bak/
+pytest_cache/
 
 # VS Code
 .vscode/

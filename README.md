@@ -2,9 +2,9 @@
 
 ![AI Courses Banner](assets/images/ai_courses_banner.png)
 
-![GitHub stars](https://img.shields.io/github/stars/bahattinyunuscetin/ai_courses?style=social)
-![GitHub forks](https://img.shields.io/github/forks/bahattinyunuscetin/ai_courses?style=social)
-![GitHub license](https://img.shields.io/github/license/bahattinyunuscetin/ai_courses?style=flat-square)
+![GitHub stars](https://img.shields.io/github/stars/bahattinyunus/turkish-ai-learning-resources?style=social)
+![GitHub forks](https://img.shields.io/github/forks/bahattinyunus/turkish-ai-learning-resources?style=social)
+![GitHub license](https://img.shields.io/github/license/bahattinyunus/turkish-ai-learning-resources?style=flat-square)
 ![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)
 
 ## 📖 Hakkında
@@ -24,7 +24,6 @@ Depo içerisindeki ana eğitim modülleri aşağıda listelenmiştir. İlgili kl
 | **[`/cocuklar_icin_ai_20hours`](./cocuklar_icin_ai_20hours)** | Çocuklar için 20 saatlik kapsamlı yapay zeka müfredatı. Temel kavramlar ve eğlenceli uygulamalar. | Çocuklar & Eğitmenler |
 | **[`/Pictoblox_AI_Uygulamalari_6hours`](./Pictoblox_AI_Uygulamalari_6hours)** | Pictoblox kullanarak blok tabanlı yapay zeka projeleri. Görüntü işleme ve ses tanıma örnekleri. | Başlangıç Seviyesi |
 | **[`/YapayZeka_ve_Algoritmalarina_Giris_3hours`](./YapayZeka_ve_Algoritmalarina_Giris_3hours)** | Hızlandırılmış giriş eğitimi. Temel algoritmalar ve mantık. | Yeni Başlayanlar |
-| **[`/vizyon`](./vizyon)** | Yapay zeka vizyonu, gelecek öngörüleri ve teorik tartışmalar. | Herkes |
 
 ---
 
@@ -35,7 +34,6 @@ Kendi öğrenme yolculuğunuzu planlamak için aşağıdaki adımları takip ede
 1.  **Temelleri Atın**: `YapayZeka_ve_Algoritmalarina_Giris_3hours` ile başlayın.
 2.  **Uygulama Yapın**: Eğer kodlamaya yeni başlıyorsanız veya genç öğrencilere öğretiyorsanız `Pictoblox_AI_Uygulamalari_6hours` harika bir pratik alanıdır.
 3.  **Derinleşin**: `cocuklar_icin_ai_20hours` (ismi "çocuklar için" olsa da temelleri çok sağlam anlatır) ile bilginizi pekiştirin.
-4.  **Vizyon Kazanın**: `vizyon` klasöründeki makalelerle ufkumuzu genişletin.
 
 ---
 
@@ -61,12 +59,20 @@ Katkılarınızı bekliyoruz! Hata düzeltmeleri, yeni örnekler veya çeviriler
 4. Dalınızı push edin (`git push origin feature/YeniOzellik`).
 5. Bir Pull Request oluşturun.
 
+## ✅ Doğrulama
+
+Python örneklerinin sözdizimini doğrulamak için Python 3 ile aşağıdaki komutu çalıştırabilirsiniz:
+
+```bash
+python3 -m compileall -q .
+```
+
 ## 📄 Lisans
 
 Bu proje MIT Lisansı ile lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakınız.
 
 ---
-*Hazırlayan: [Yunus Çetin](https://github.com/arch-yunus)*
+*Hazırlayan: [Yunus Çetin](https://github.com/bahattinyunus)*
 
 ---
 
